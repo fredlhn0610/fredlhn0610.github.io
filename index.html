@@ -1,164 +1,135 @@
-<!DOCTYPE html>
-<html data-bs-theme="light" lang="en">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>Home - Goobox</title>
-    <link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="/assets/css/Lato.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.5.5/css/simple-line-icons.min.css">
-    <link rel="stylesheet" href="/assets/css/bss-overrides.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>GOOBOX | Kitchen tools, coffee gear &amp; everyday tech</title>
+  <meta name="description" content="Discover GOOBOX heated ice cream scoops, hand grinders, milk frothers and everyday tech. Explore the details and find each product on Amazon.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/strawberry.webp">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
 </head>
-
-<body>
-    <nav class="navbar navbar-expand bg-light">
-        <div class="container"><a class="navbar-brand" href="#">Goobox</a><button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navcol-1"></button>
-            <div class="collapse navbar-collapse" id="navcol-1"><a class="btn btn-primary ms-auto" role="button" href="#">Sign In</a></div>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.7"/><path d="m16 16 5.5 5.5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="menu-icon" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+  <symbol id="rays" viewBox="0 0 64 56"><path fill="currentColor" stroke="none" d="M5.3 34C5.5 26 8 8 10 4a4.7 4.7 0 0 1 8.9 3C18 12 12 29 9.6 35a2.3 2.3 0 0 1-4.3-1Zm15.8 5.2C26 31 38.6 16.7 43 13.4c5.9-4.4 11.4 2.4 6 7.4-4.6 4.4-18.4 16.2-25 21.3-2.3 1.6-4.3-.4-2.9-2.9ZM29 50c5.2-3.2 21.9-9.8 27.1-10.4 7.5-1 8.5 7.3 2.1 8.9-5.9 1.4-21.6 4.2-28.1 4.8-2.4.3-3.2-2.1-1.1-3.3Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap top-inner">
+    <button id="mobile-toggle" class="plain-icon" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><svg class="icon"><use href="#menu-icon"/></svg></button>
+    <a class="brand" href="#top" aria-label="Goobox home"><img src="assets/goobox.svg" alt="GOOBOX" width="983" height="97"></a>
+    <nav id="main-nav" aria-label="Main">
+      <div class="nav-wrap">
+        <button id="shop-toggle" aria-controls="shop-list" aria-expanded="false">Products <svg class="icon"><use href="#chevron"/></svg></button>
+        <div id="shop-list" hidden>
+          <button data-category="all">Shop all products <svg class="icon"><use href="#arrow"/></svg></button>
+          <button data-category="dessert">Ice cream scoops</button>
+          <button data-category="coffee">Coffee &amp; tea</button>
+          <button data-category="tech">Everyday tech</button>
         </div>
+      </div>
+      <button data-guide="scoop">Product Guides</button>
+      <a href="#about">Our Story</a>
+      <a href="#support">Support</a>
+      <a class="mobile-buy" href="https://www.amazon.com/s?k=GOOBOX&amp;rh=p_89%3AGOOBOX" target="_blank" rel="noopener noreferrer">Shop on Amazon <svg class="icon"><use href="#external"/></svg></a>
     </nav>
-    <header class="text-center text-white masthead" style="background:url('/assets/img/bg-masthead.jpg')no-repeat center center;background-size:cover;">
-        <div class="overlay"></div>
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-9 position-relative mx-auto">
-                    <h1 class="mb-5">Build a landing page for your business or project and generate more leads!</h1>
-                </div>
-                <div class="col-md-10 col-lg-8 col-xl-7 position-relative mx-auto">
-                    <form>
-                        <div class="row">
-                            <div class="col-12 col-md-9 mb-2 mb-md-0"><input class="form-control form-control-lg" type="email" placeholder="Enter your email..."></div>
-                            <div class="col-12 col-md-3"><button class="btn btn-primary btn-lg" type="submit">Sign up!</button></div>
-                        </div>
-                    </form>
-                </div>
-            </div>
+    <div class="tools">
+      <button class="plain-icon" id="search-open" aria-label="Search products"><svg class="icon"><use href="#magnify"/></svg></button>
+      <a class="pill amazon head-buy" href="https://www.amazon.com/s?k=GOOBOX&amp;rh=p_89%3AGOOBOX" target="_blank" rel="noopener noreferrer">Shop on Amazon <svg class="icon"><use href="#external"/></svg></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section id="hero" data-slide="0" aria-label="Product highlights" aria-roledescription="carousel">
+    <div class="hero-art" aria-hidden="true"><div class="scene ice"></div><div class="scene coffee"></div><div class="scene matcha"></div></div>
+    <div class="wrap hero-inner">
+      <div class="hero-content" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow" id="hero-label">Heated Ice Cream Scoop</p>
+        <h1><span id="title-first">The perfect</span><br><span class="line-two"><span id="title-last">scoop.</span><svg aria-hidden="true"><use href="#rays"/></svg></span></h1>
+        <p class="lead" id="hero-description">Glide through hard ice cream with three heat settings and a rechargeable handle.</p>
+        <div class="hero-actions">
+          <button id="hero-buy" class="pill" data-product="scoop" data-color="1">Shop now <svg class="icon"><use href="#arrow"/></svg></button>
+          <button id="hero-guide" class="text-link" data-guide="scoop" data-color="1">How it works</button>
         </div>
-    </header>
-    <section class="text-center bg-light features-icons">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4">
-                    <div class="mb-5 mb-lg-0 mx-auto features-icons-item mb-lg-3">
-                        <div class="d-flex features-icons-icon"><i class="icon-screen-desktop m-auto text-primary" data-bss-hover-animate="pulse"></i></div>
-                        <h3>Fully Responsive</h3>
-                        <p class="lead mb-0">This theme will look great on any device, no matter the size!</p>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="mb-5 mb-lg-0 mx-auto features-icons-item mb-lg-3">
-                        <div class="d-flex features-icons-icon"><i class="icon-layers m-auto text-primary" data-bss-hover-animate="pulse"></i></div>
-                        <h3>Bootstrap 5 Ready</h3>
-                        <p class="lead mb-0">Featuring the latest build of the new Bootstrap 5 framework!</p>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="mb-5 mb-lg-0 mx-auto features-icons-item mb-lg-3">
-                        <div class="d-flex features-icons-icon"><i class="icon-check m-auto text-primary" data-bss-hover-animate="pulse"></i></div>
-                        <h3>Easy to Use</h3>
-                        <p class="lead mb-0">Ready to use with your own content, or customize the source files!</p>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div class="slide-controls">
+        <button id="prev" class="circle" aria-label="Previous highlight"><svg class="icon reverse"><use href="#arrow"/></svg></button>
+        <button id="next" class="circle" aria-label="Next highlight"><svg class="icon"><use href="#arrow"/></svg></button>
+        <div class="steps" aria-label="Choose a highlight">
+          <button aria-label="Heated Ice Cream Scoop" aria-current="true"></button>
+          <button aria-label="Manual Coffee Grinder"></button>
+          <button aria-label="Rechargeable Milk Frother"></button>
         </div>
-    </section>
-    <section class="showcase">
-        <div class="container-fluid p-0">
-            <div class="row g-0">
-                <div class="col-lg-6 text-white order-lg-2 showcase-img" style="background-image:url(&quot;/assets/img/bg-showcase-1.jpg&quot;);"><span></span></div>
-                <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                    <h2>Fully Responsive Design</h2>
-                    <p class="lead mb-0">When you use a theme created with Bootstrap, you know that the theme will look great on any device, whether it's a phone, tablet, or desktop the page will behave responsively!</p>
-                </div>
-            </div>
-            <div class="row g-0">
-                <div class="col-lg-6 text-white showcase-img" style="background-image:url(&quot;/assets/img/bg-showcase-2.jpg&quot;);"><span></span></div>
-                <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                    <h2>Updated For Bootstrap 5</h2>
-                    <p class="lead mb-0">Newly improved, and full of great utility classes, Bootstrap 5 is leading the way in mobile responsive web development! All of the themes are now using Bootstrap 5!</p>
-                </div>
-            </div>
-            <div class="row g-0">
-                <div class="col-lg-6 text-white order-lg-2 showcase-img" style="background-image:url(&quot;/assets/img/bg-showcase-3.jpg&quot;);"><span></span></div>
-                <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                    <h2>Easy to Use &amp;&nbsp;Customize</h2>
-                    <p class="lead mb-0">Landing Page is just HTML and CSS with a splash of SCSS for users who demand some deeper customization options. Out of the box, just add your content and images, and your new landing page will be ready to go!</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="text-center bg-light testimonials">
-        <div class="container">
-            <h2 class="mb-5">What people are saying...</h2>
-            <div class="row">
-                <div class="col-lg-4">
-                    <div class="mb-5 mb-lg-0 mx-auto testimonial-item"><img class="rounded-circle img-fluid mb-3" src="/assets/img/testimonials-1.jpg">
-                        <h5>Margaret E.</h5>
-                        <p class="fw-light mb-0">"This is fantastic! Thanks so much guys!"</p>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="mb-5 mb-lg-0 mx-auto testimonial-item"><img class="rounded-circle img-fluid mb-3" src="/assets/img/testimonials-2.jpg">
-                        <h5>Fred S.</h5>
-                        <p class="fw-light mb-0">"Bootstrap is amazing. I've been using it to create lots of super nice landing pages."</p>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="mb-5 mb-lg-0 mx-auto testimonial-item"><img class="rounded-circle img-fluid mb-3" src="/assets/img/testimonials-3.jpg">
-                        <h5>Sarah W.</h5>
-                        <p class="fw-light mb-0">"Thanks so much for making these free resources available to us!"</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="text-center text-white call-to-action" style="background:url(&quot;/assets/img/bg-masthead.jpg&quot;) no-repeat center center;background-size:cover;">
-        <div class="overlay"></div>
-        <div class="container">
-            <div class="row">
-                <div class="col-xl-9 position-relative mx-auto">
-                    <h2 class="mb-4">Ready to get started? Sign up now!</h2>
-                </div>
-                <div class="col-md-10 col-lg-8 col-xl-7 position-relative mx-auto">
-                    <form>
-                        <div class="row">
-                            <div class="col-12 col-md-9 mb-2 mb-md-0"><input class="form-control form-control-lg" type="email" placeholder="Enter your email..."></div>
-                            <div class="col-12 col-md-3"><button class="btn btn-primary btn-lg" type="submit">Sign up!</button></div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer class="bg-light footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 text-center text-lg-start h-100 my-auto">
-                    <ul class="list-inline mb-2">
-                        <li class="list-inline-item"><a href="#">About</a></li>
-                        <li class="list-inline-item"><span>⋅</span></li>
-                        <li class="list-inline-item"><a href="#">Contact</a></li>
-                        <li class="list-inline-item"><span>⋅</span></li>
-                        <li class="list-inline-item"><a href="#">Terms of &nbsp;Use</a></li>
-                        <li class="list-inline-item"><span>⋅</span></li>
-                        <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
-                    </ul>
-                    <p class="text-muted mb-4 mb-lg-0 small">© Goobox 2025. All Rights Reserved.</p>
-                </div>
-                <div class="col-lg-6 text-center text-lg-end h-100 my-auto">
-                    <ul class="list-inline mb-0">
-                        <li class="list-inline-item"><a href="#"><i class="fa fa-facebook fa-2x fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a href="#"><i class="fa fa-twitter fa-2x fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a href="#"><i class="fa fa-instagram fa-2x fa-fw"></i></a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="/assets/js/bs-init.js"></script>
+      </div>
+    </div>
+  </section>
+  <section id="products" class="wrap collection" aria-labelledby="collection-title">
+    <div class="section-heading">
+      <h2 id="collection-title">Featured products</h2>
+      <button class="more-link" id="view-all">View all products <svg class="icon"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="filter-row" hidden>
+      <button data-category="all">All products</button>
+      <button data-category="dessert">Ice cream scoops</button>
+      <button data-category="coffee">Coffee &amp; tea</button>
+      <button data-category="tech">Everyday tech</button>
+    </div>
+    <div id="product-grid" aria-live="polite"></div>
+    <noscript><p>View the <a href="https://www.amazon.com/dp/B0GVRTNDP9">heated scoop</a>, <a href="https://www.amazon.com/dp/B0H33DWN7S">coffee grinder</a>, <a href="https://www.amazon.com/dp/B0H6WRN8LR">milk frother</a> or <a href="https://www.amazon.com/dp/B0G8KZSYRV">Blu-ray drive</a> on Amazon.</p></noscript>
+  </section>
+  <section id="about" class="story" aria-labelledby="story-heading">
+    <div class="wrap story-inner">
+      <div class="story-photo" role="img" aria-label="Coffee and a GOOBOX hand grinder on a sunny kitchen counter"></div>
+      <div class="story-copy">
+        <p class="eyebrow">Our story</p>
+        <h2 id="story-heading">Little things we <br>look forward to.</h2>
+        <p>Fresh beans turning in a hand grinder. The first spoonful of strawberry ice cream. A stack of old family photos waiting on a disc.</p>
+        <p>At GOOBOX, we make simple tools for moments like these, from the kitchen counter to the desk.</p>
+        <button class="more-link" data-category="all">Explore our products <svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section id="support" class="wrap support" aria-labelledby="support-heading">
+    <div>
+      <p class="eyebrow">Support</p>
+      <h2 id="support-heading">How can we help?</h2>
+      <button class="more-link" data-guide="scoop">Browse product guides <svg class="icon"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="faqs">
+      <details><summary>Where can I buy GOOBOX products?<svg class="icon"><use href="#plus"/></svg></summary>
+        <p>Select a product here, choose a color if available, then follow its Amazon link. Amazon shows current prices, delivery options and availability for your address.</p></details>
+      <details><summary>Which ice cream scoop should I choose?<svg class="icon"><use href="#plus"/></svg></summary>
+        <p>Both have three heat settings. The <button data-product="scoop">original heated scoop</button> uses indicator lights and comes in black or cream. The <button data-product="digital">digital scoop</button> displays the temperature on the handle.</p></details>
+      <details><summary>What’s the difference between the grinders?<svg class="icon"><use href="#plus"/></svg></summary>
+        <p>The <button data-product="mill">glass-jar grinder</button> has a ceramic burr and six settings on an exterior ring. The <button data-product="portable">portable grinder</button> uses a stainless steel burr and a click dial for finer adjustments.</p></details>
+      <details><summary>How do I get help with an Amazon order?<svg class="icon"><use href="#plus"/></svg></summary>
+        <p>Open <a href="https://www.amazon.com/gp/your-account/order-history" target="_blank" rel="noopener noreferrer">Your Orders on Amazon</a> and select your GOOBOX item. You can check delivery, request an eligible return or contact the seller from your order.</p></details>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a href="#top" class="brand" aria-label="Goobox home"><img src="assets/goobox.svg" alt="GOOBOX" width="983" height="97"></a>
+      <nav aria-label="Footer"><button data-category="all">All products</button><button data-guide="scoop">Product guides</button><a href="#about">Our story</a><a href="#support">Support</a></nav>
+      <a class="more-link" href="https://www.amazon.com/s?k=GOOBOX&amp;rh=p_89%3AGOOBOX" target="_blank" rel="noopener noreferrer">Shop on Amazon <svg class="icon"><use href="#external"/></svg></a>
+    </div>
+    <div class="foot-base"><span>© 2026 GOOBOX</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+<dialog id="panel" aria-labelledby="panel-title">
+  <button class="circle close" id="close-panel" aria-label="Close dialog"><svg class="icon"><use href="#close"/></svg></button>
+  <div id="panel-contents"></div>
+</dialog>
 </body>
-
 </html>
